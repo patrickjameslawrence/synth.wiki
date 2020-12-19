@@ -20,3 +20,6 @@ Welcome to the Synth wiki! Here's a list of all the commands Synth currently sup
     
     * `channel` - Allows you to change the channel that highlights are sent in.
 
+    * `requiredtocreate` - Changes the amount of highlights emoji reactions that are required for a highlights message to be created. Changing this number will only affect messages going forward and will not check past messages if they have enough reactions to become a highlight
+
+    * `requiredtodelete` = Changes the amount of highlights emoji reactions that are required for a highlights message to be deleted. When enough people remove their reactions from the message, then the highlights message will be deleted.
